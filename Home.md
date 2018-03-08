@@ -180,7 +180,7 @@ general_settings:
   
   # Choose the language of this plugin. The value must be supported
   # and follow the format "language_COUNTRY". For example en_US.
-  # Submit Translations: https://bitbucket.org/AventiumSoftworks/skychanger/issues
+  # Submit Translations: https://github.com/dscalzi/SkyChanger/issues
   # Supported languages:
   # - en_US (English, United States)
   # - it_IT (Italiano, Italia)
@@ -213,7 +213,7 @@ SkyChanger has built-in multilanguage support. If you wish to change the languag
 * ישראל, עברית (iw_IL)
 * Magyar, Magyarország (hu_HU)
 
-If you would like to contribute your language or correct an incorrect translation, [follow this quick guide](https://bitbucket.org/AventiumSoftworks/skychanger/wiki/Translation%20Guide).
+If you would like to contribute your language or correct an incorrect translation, [follow this quick guide](https://github.com/dscalzi/SkyChanger/wiki/Translation-Guide).
 
 *Translation Credits: Daniel Scalzi (English, Italiano), Kenzie667 (Deutsche), Casper (Nederlands), Essi (Español), Ørjan Oliversen (Norsk), Amit (עברית), [montlikadani](https://www.spigotmc.org/members/toldi.251100/) (Magyar)*
 
@@ -221,7 +221,7 @@ If you would like to contribute your language or correct an incorrect translatio
 
 # Developer API
 
-If you want to hook SkyChanger into your own plugin or simply want to extend functionality, you may use the provided API. If you feel the API is missing anything, or should be changed, please [let us know](https://bitbucket.org/AventiumSoftworks/skychanger/issues?status=new&status=open).
+If you want to hook SkyChanger into your own plugin or simply want to extend functionality, you may use the provided API. If you feel the API is missing anything, or should be changed, please [let us know](https://github.com/dscalzi/SkyChanger/issues).
 
 **Download Latest**: [![bintray](https://api.bintray.com/packages/dscalzi/maven/SkyChanger/images/download.svg)](https://bintray.com/dscalzi/maven/SkyChanger/_latestVersion)
 
