@@ -13,7 +13,7 @@
 
 ***
 
-SkyChanger is a light-weight plugin built using the Spigot API. The main function of this plugin is to change the color of the sky for yourself, a specific player, a specific world, or everyone. This plugin functions by sending a packet with a specified ID to the target player(s). **Every packet number that is not 0 will cause rain to appear, and higher magnitude packer numbers increase the intensity of the rain. For an optimal experience it is recommended to use this plugin with [Optifine][optifinelink] and to turn rain and rain particles off. If this is not possible or inconvenient, rain is automatically turned off in `Desert` and `Mesa` biomes. You may want to use this plugin exclusively there.**
+SkyChanger is a light-weight plugin built using the Spigot API. The main function of this plugin is to change the color of the sky for yourself, a specific player, a specific world, or everyone. This plugin functions by sending a packet with a specified ID to the target player(s). **Every packet number that is not 0 will cause rain to appear, and higher magnitude packet numbers increase the intensity of the rain. For an optimal experience it is recommended to use this plugin with [Optifine][optifinelink] and to turn rain and rain particles off. If this is not possible or inconvenient, rain is automatically turned off in `Desert` and `Mesa` biomes. You may want to use this plugin exclusively there.**
 
 If you have optifine installed, you should turn off Rain Splash, which can be found under **Options > Video Settings > Animations > Rain Splash**. You could also turn off regular rainfall, however this does not cause any lag. If you want to do this aswell, you can find it under **Options > Video Settings > Details > Rain & Snow**.
 
@@ -83,7 +83,7 @@ Number/Range | Description
 
 These numbers are just the standard effects. The effects will change if you have night vision on, for example. The effects work best in the Overworld and may not produce any changes in the Nether or End.
 
-**If you want to reset your sky, your best option is to use a packer number of `0` or reconnect to the server you're on.**
+**If you want to reset your sky, your best option is to use a packet number of `0` or reconnect to the server you're on.**
 
 ***
 
