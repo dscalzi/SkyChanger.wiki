@@ -13,7 +13,7 @@
 
 ***
 
-SkyChanger is a light-weight plugin built using the Spigot API. The main function of this plugin is to change the color of the sky for yourself, a specific player, a specific world, or everyone. This plugin functions by sending a packet with a specified ID to the target player(s). **Every packet number that is not 0 will cause rain to appear, and higher magnitude packet numbers increase the intensity of the rain. For an optimal experience it is recommended to use this plugin with [Optifine][optifinelink] and to turn rain and rain particles off. If this is not possible or inconvenient, rain is automatically turned off in `Desert` and `Mesa` biomes. You may want to use this plugin exclusively there.**
+SkyChanger is a light-weight plugin built for Spigot and Sponge. The main function of this plugin is to change the color of the sky for yourself, a specific player, a specific world, or everyone. This plugin functions by sending a packet with a specified ID to the target player(s). **Every packet number that is not 0 will cause rain to appear, and higher magnitude packet numbers increase the intensity of the rain. For an optimal experience it is recommended to use this plugin with [Optifine][optifinelink] and to turn rain and rain particles off. If this is not possible or inconvenient, rain is automatically turned off in `Desert` and `Mesa` biomes. You may want to use this plugin exclusively there.**
 
 If you have optifine installed, you should turn off Rain Splash, which can be found under **Options > Video Settings > Animations > Rain Splash**. You could also turn off regular rainfall, however this does not cause any lag. If you want to do this aswell, you can find it under **Options > Video Settings > Details > Rain & Snow**.
 
@@ -90,6 +90,8 @@ These numbers are just the standard effects. The effects will change if you have
 # Permissions
 
 Note that the self permissions are automatically granted if a user has access to either the others, all, or world permissions.
+
+On sponge, wildcard permissions do not exist. Omit the `.*` to get the same functionality.
 
 Permission | Descrption | Default
 :--------- | :--------- | :-----
@@ -223,7 +225,10 @@ If you would like to contribute your language or correct an incorrect translatio
 
 If you want to hook SkyChanger into your own plugin or simply want to extend functionality, you may use the provided API. If you feel the API is missing anything, or should be changed, please [let us know](https://github.com/dscalzi/SkyChanger/issues).
 
-**Download Latest**: [![bintray](https://api.bintray.com/packages/dscalzi/maven/SkyChanger/images/download.svg)](https://bintray.com/dscalzi/maven/SkyChanger/_latestVersion)
+**Download Latest**:
+
+Bukkit: [![bintray](https://api.bintray.com/packages/dscalzi/maven/SkyChanger-Bukkit/images/download.svg)](https://bintray.com/dscalzi/maven/SkyChanger-Bukkit/_latestVersion)
+Sponge: [![bintray](https://api.bintray.com/packages/dscalzi/maven/SkyChanger-Sponge/images/download.svg)](https://bintray.com/dscalzi/maven/SkyChanger-Sponge/_latestVersion)
 
 *Javadocs are not hosted, however they are provided on the maven repository.*
 
@@ -236,9 +241,17 @@ If you want to hook SkyChanger into your own plugin or simply want to extend fun
     <url>http://jcenter.bintray.com</url>
 </repository>
 
+<!-- For Bukkit -->
 <dependency>
   <groupId>com.dscalzi</groupId>
-  <artifactId>SkyChanger</artifactId>
+  <artifactId>SkyChanger-Bukkit</artifactId>
+  <version>VERSION</version>
+</dependency>
+
+<!-- For Sponge -->
+<dependency>
+  <groupId>com.dscalzi</groupId>
+  <artifactId>SkyChanger-Sponge</artifactId>
   <version>VERSION</version>
 </dependency>
 ```
@@ -252,7 +265,10 @@ repositories {
 }
 
 dependencies {
-    compile 'com.dscalzi:SkyChanger:VERSION'
+    // For Bukkit
+    compile 'com.dscalzi:SkyChanger-Bukkit:VERSION'
+    // For Sponge
+    compile 'com.dscalzi:SkyChanger-Sponge:VERSION'
 }
 ```
 
