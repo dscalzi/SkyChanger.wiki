@@ -44,10 +44,12 @@ Command | Description | Required Permission
 **/SkyChanger <#>** | Change the color of your personal sky using a packet number. | `skychanger.changesky.self`
 **/SkyChanger <#> [player]** | Change the sky color for a specific player. The player argument may either be a name or UUID. | `skychanger.changesky.others`
 **/SkyChanger <#> [-a]** | Change the sky color for everyone online. | `skychanger.changesky.all`
+**/SkyChanger <#> [-r <#>]** | Change the sky color for everyone within a given radius. | `skychanger.changesky.radius.[* OR limit]`
 **/SkyChanger <#> [-w [world]]** | Change the sky color for everyone in [world]. If the world paramter is left blank, your current world will be the target. | `skychanger.changesky.world.[* OR world]`
 **/SkyChanger freeze/unfreeze** | Freeze/unfreeze yourself. | `skychanger.freeze.self`
 **/SkyChanger freeze/unfreeze [player]** | Freeze/unfreeze a specific player. | `skychanger.freeze.others`
 **/SkyChanger freeze/unfreeze [-a]** | Freeze/unfreeze everyone online. | `skychanger.freeze.all`
+**/SkyChanger freeze/unfreeze [-r <#>]** | Freeze/unfreeze everyone within a given radius. | `skychanger.freeze.radius.[* OR limit]`
 **/SkyChanger freeze/unfreeze [-w [world]]** | Freeze/unfreeze everyone in [world]. If the world paramter is left blank, your current world will be the target. | `skychanger.freeze.world.[* OR world]`
 **/SkyChanger reload** | Reload the configuration file. | `skychanger.reload`
 **/SkyChanger version** | Display plugin version information. | -
@@ -99,12 +101,16 @@ Permission | Descrption | Default
 `skychanger.changesky.*` | Access to every part of the main SkyChanger command. | OP
 `skychanger.changesky.self` | Access to change your personal sky color. | OP
 `skychanger.changesky.others` | Access to changing a specific person's sky color. | OP
+`skychanger.changesky.radius.*` | Access to change the sky color for all players within a radius. | OP
+`skychanger.changesky.radius.[limit]` | Access to change the sky color for all players within a limited radius. | OP
 `skychanger.changesky.world.*` | Access to changing a specific world's sky color. | OP
 `skychanger.changesky.world.[world]` | Access to changing the sky color of ONLY [world]. | OP
 `skychanger.changesky.all` | Access to changing the sky color of all online players. | OP
 `skychanger.freeze.*` | Access to every part of the SkyChanger freeze and unfreeze commands. | OP
 `skychanger.freeze.self` | Access to freeze/unfreeze yourself. | OP
 `skychanger.freeze.others` | Access to freeze/unfreeze a specific person. | OP
+`skychanger.freeze.radius.*` | Access to freeze/unfreeze all players within a radius. | OP
+`skychanger.freeze.radius.[limit]` | Access to freeze/unfreeze all players within a limited radius. | OP
 `skychanger.freeze.world.*` | Access to freeze/unfreeze a specific world. | OP
 `skychanger.freeze.world.[world]` | Access to freeze/unfreeze ONLY [world]. | OP
 `skychanger.freeze.all` | Access to freeze/unfreeze all online players. | OP
@@ -130,6 +136,8 @@ skychanger.*
 >>
 >> skychanger.changesky.others
 >>
+>> skychanger.changesky.radius.[* OR limit]
+>>
 >> skychanger.changesky.world.*
 >>>
 >>> skychanger.changesky.world.[world]
@@ -141,6 +149,8 @@ skychanger.*
 >> skychanger.freeze.self
 >>
 >> skychanger.freeze.others
+>>
+>> skychanger.freeze.radius.[* OR limit]
 >>
 >> skychanger.freeze.world.*
 >>>
