@@ -41,10 +41,10 @@ If you have optifine installed, you should turn off Rain Splash, which can be fo
 
 Command | Description | Required Permission
 :------ | :---- | :-----------
-**/SkyChanger <#>** | Change the color of your personal sky using a packet number. | `skychanger.changesky.self`
-**/SkyChanger <#> [player]** | Change the sky color for a specific player. The player argument may either be a name or UUID. | `skychanger.changesky.others`
-**/SkyChanger <#> [-a]** | Change the sky color for everyone online. | `skychanger.changesky.all`
-**/SkyChanger <#> [-r <#>]** | Change the sky color for everyone within a given radius. | `skychanger.changesky.radius.[* OR limit]`
+**/SkyChanger <#> [#]** | Change the color of your personal sky using a packet number. The second number is optional. It can be used for more color combinations. | `skychanger.changesky.self`
+**/SkyChanger <#> [#] [player]** | Change the sky color for a specific player. The player argument may either be a name or UUID. | `skychanger.changesky.others`
+**/SkyChanger <#> [#] [-a]** | Change the sky color for everyone online. | `skychanger.changesky.all`
+**/SkyChanger <#> [#] [-r <#>]** | Change the sky color for everyone within a given radius. | `skychanger.changesky.radius.[* OR limit]`
 **/SkyChanger <#> [-w [world]]** | Change the sky color for everyone in [world]. If the world paramter is left blank, your current world will be the target. | `skychanger.changesky.world.[* OR world]`
 **/SkyChanger freeze/unfreeze** | Freeze/unfreeze yourself. | `skychanger.freeze.self`
 **/SkyChanger freeze/unfreeze [player]** | Freeze/unfreeze a specific player. | `skychanger.freeze.others`
@@ -84,6 +84,8 @@ Number/Range | Description
 [`3.4028236E38`, `infinity`) | Eternal Darkness, **no rain**.
 
 These numbers are just the standard effects. The effects will change if you have night vision on, for example. The effects work best in the Overworld and may not produce any changes in the Nether or End.
+
+These effects will vary when providing a second number (ex. /skychanger 3 = red, /skychanger 3 10 = light blue)
 
 **If you want to reset your sky, your best option is to use a packet number of `0` or reconnect to the server you're on.**
 
