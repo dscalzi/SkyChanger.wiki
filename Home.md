@@ -85,7 +85,7 @@ Number/Range | Description
 
 These numbers are just the standard effects. The effects will change if you have night vision on, for example. The effects work best in the Overworld and may not produce any changes in the Nether or End.
 
-These effects will vary when providing a second number (ex. /skychanger 3 = red, /skychanger 3 10 = light blue)
+These effects will vary when providing a second number (ex. /skychanger 4 = red, /skychanger 4 10 = light blue). Note that if you omit the second number, that packet will not be reset. To reset it, run the command with the value set to 0 (ex. /skychanger 4 0 = restore red sky).
 
 **If you want to reset your sky, your best option is to use a packet number of `0` or reconnect to the server you're on.**
 
