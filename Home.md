@@ -204,6 +204,7 @@ general_settings:
   # - iw_IL (ישראל, עברית)
   # - hu_HU (Magyar, Magyarország)
   # - zh_CN (简体中文, 中国)
+  # - ja_JP (日本語, 日本)
   language: en_US
 
 ```
@@ -226,10 +227,11 @@ SkyChanger has built-in multilanguage support. If you wish to change the languag
 * ישראל, עברית (iw_IL)
 * Magyar, Magyarország (hu_HU)
 * 简体中文, 中国 (zh_CN)
+* 日本語, 日本 (ja_JP)
 
 If you would like to contribute your language or correct an incorrect translation, [follow this quick guide](https://github.com/dscalzi/SkyChanger/wiki/Translation-Guide).
 
-*Translation Credits: Daniel Scalzi (English, Italiano), Kenzie667 (Deutsche), Casper (Nederlands), Essi (Español), Ørjan Oliversen (Norsk), Amit (עברית), [montlikadani](https://www.spigotmc.org/members/toldi.251100/) (Magyar), Richard Zheng (简体中文)*
+*Translation Credits: Daniel Scalzi (English, Italiano), Kenzie667 (Deutsche), Casper (Nederlands), Essi (Español), Ørjan Oliversen (Norsk), Amit (עברית), [montlikadani](https://www.spigotmc.org/members/toldi.251100/) (Magyar), Richard Zheng (简体中文), [JanMaki](https://github.com/JanMaki) (日本語, 日本)*
 
 ---
 
