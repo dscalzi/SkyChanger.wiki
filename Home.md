@@ -371,4 +371,10 @@ public void skychangerTests(Player player) {
 ![Packet -1 at Night while Frozen](http://i.imgur.com/lfs10p6.png "Packet -1 at Night while Frozen")
 *Packet -1 at Night while Frozen*
 
+![/SkyChanger 3 10 at Day while frozen.](https://i.imgur.com/ej5p24Z.png "/SkyChanger 3 10 at Day while frozen.")
+*/SkyChanger 3 10 at Day while frozen.*
+
+![/SkyChanger 4 10 at Day](https://i.imgur.com/xlYcyCO.png "/SkyChanger 4 10 at Day")
+*/SkyChanger 4 10 at Day*
+
 [optifinelink]: http://optifine.net/ "Optifine Website"
