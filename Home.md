@@ -282,9 +282,9 @@ repositories {
 
 dependencies {
     // For Bukkit
-    compile 'com.dscalzi:SkyChanger-Bukkit:VERSION'
+    implementation 'com.dscalzi:SkyChanger-Bukkit:VERSION'
     // For Sponge
-    compile 'com.dscalzi:SkyChanger-Sponge:VERSION'
+    implementation 'com.dscalzi:SkyChanger-Sponge:VERSION'
 }
 ```
 
