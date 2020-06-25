@@ -304,15 +304,15 @@ public void skychangerTests(Player player) {
 
     // Change the sky and save the result.
     // Equivalent to /SkyChanger 3
-    boolean result1 = api.changeSky(SkyChanger.wrapPlayer(player), SkyPacket.FADE_VALUE, 3F);
+    boolean result1 = api.changeSky(SkyChanger.wrapPlayer(player), SkyPacket.RAIN_LEVEL_CHANGE, 3F);
 
     if(result1) {
         player.sendMessage("Why did the sky turn red?");
     }
 
     // Equivalent to /SkyChanger 4 8
-    boolean result2 = api.changeSky(SkyChanger.wrapPlayer(player), SkyPacket.FADE_VALUE, 4F)
-                 && api.changeSky(SkyChanger.wrapPlayer(player), SkyPacket.FADE_TIME, 8F);
+    boolean result2 = api.changeSky(SkyChanger.wrapPlayer(player), SkyPacket.RAIN_LEVEL_CHANGE, 4F)
+                 && api.changeSky(SkyChanger.wrapPlayer(player), SkyPacket.THUNDER_LEVEL_CHANGE, 8F);
 
     if(result2) {
         player.sendMessage("Why did the sky turn light blue?");
